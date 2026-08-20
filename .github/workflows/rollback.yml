@@ -93,7 +93,7 @@ jobs:
 
       - name: Notify rollback
         if: always()
-        uses: slackapi/slack-github-action@v1.26.0
+        uses: slackapi/slack-github-action@v4.0.0
         if: ${{ secrets.SLACK_WEBHOOK_URL != '' }}
         with:
           payload: |
