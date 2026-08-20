@@ -25,6 +25,6 @@
     "uuid": "^10.0.0"
   },
   "devDependencies": {
-    "socket.io-client": "^4.7.5"
+    "socket.io-client": "^4.8.3"
   }
 }
